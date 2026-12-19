@@ -1,0 +1,9 @@
+gradio==6.3.0
+sentence-transformers>=3.0,<6.0
+faiss-cpu
+transformers>=4.45,<5.0
+torch
+accelerate
+pypdf
+python-docx
+numpy>=1.26,<3.0
